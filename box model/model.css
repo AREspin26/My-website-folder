@@ -1,0 +1,38 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-size: 40px;
+  box-sizing:border-box;
+}
+
+.box-one {
+  background-color: hsl(340, 35%, 69%);;
+  padding:100px;
+  height: 700x;
+  width:500px;
+  border:20px solid  hsl(253, 49%, 78%);
+  margin: 100px;
+  
+
+}
+
+.box-two{
+ background-color:  hsl(244, 63%, 66%);;
+  padding:100px;
+  height: 700x;
+  width:500px;
+   border:20px solid  hsl(253, 49%, 78%);
+  margin: 100px;
+}
+
+
+
+
+  .box-three{
+ background-color: rgb(142, 181, 240);
+  padding:200px;
+  height: 1400x;
+  width:1000px;
+   border:20px solid  hsl(253, 49%, 78%);
+  margin: 100px;
+}
